@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="button_grey">#B0B4BA</color>
+    <color name="grey_light">#d8d8d8</color> <!-- guest -->
+    <color name="grey_dark">#555555</color><!-- guest -->
+
+    <color name="black_overlay">#66000000</color>
+    <color name="warning_color">#EFAA11</color>
+    <color name="chart_color">#DCE9FC</color>
+    <color name="line_color">#1AA7DF</color>
+
+    <color name="grey">#808080</color><!-- guest -->
+    <color name="team_blue">#002B61</color>
+</resources>
