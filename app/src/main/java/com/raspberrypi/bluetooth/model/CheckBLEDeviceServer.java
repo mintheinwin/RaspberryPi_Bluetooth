@@ -14,6 +14,9 @@ import androidx.core.app.ActivityCompat;
 import java.io.IOException;
 import java.util.UUID;
 
+/*
+Created by Min Thein Win on 06/June/2024.
+*/
 
 public class CheckBLEDeviceServer implements Runnable{
     private UUID myUUID;
