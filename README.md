@@ -1,2 +1,4 @@
 # RaspberryPi_Bluetooth
-Connect RaspberryPi via Bluetooth Android Phone and Trigger Solenoid 
+Connect the Raspberry Pi to an Android phone via Bluetooth and trigger the solenoid.
+
+This code is for android app client side. 
